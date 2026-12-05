@@ -1,0 +1,145 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4ff;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 25px 8%;
+    text-align: center;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+header p {
+    color: #bfdbfe;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.welcome {
+    background: linear-gradient(135deg, #1e40af, #6366f1);
+    color: white;
+    padding: 55px 30px;
+    border-radius: 18px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    margin-bottom: 25px;
+}
+
+button {
+    background: #fbbf24;
+    color: #172554;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 5px;
+}
+
+button:hover {
+    background: #f59e0b;
+    transform: translateY(-2px);
+}
+
+.lesson {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.lesson h2 {
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+.lesson h3 {
+    margin: 15px 0;
+}
+
+.problem {
+    background: #eff6ff;
+    padding: 20px;
+    border-left: 5px solid #3b82f6;
+    border-radius: 8px;
+    margin: 25px 0;
+}
+
+.tutor {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    resize: vertical;
+}
+
+#response {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #dbeafe;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .welcome h1 {
+        font-size: 25px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    .lesson {
+        padding: 20px;
+    }
+}
